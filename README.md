@@ -14,6 +14,7 @@
 | 编程练习 06 | [图像倾斜矫正](project/04_geometric_transforms/image_deskew/README.md) | 几何变换 |
 | 编程练习 07 | [书本透视矫正](project/04_geometric_transforms/book_rectification/README.md) | 几何变换 |
 | 编程练习 08 | [Gamma 矫正](project/05_intensity_transforms/gamma_correction/README.md) | 灰度变换与增强 |
+| 编程练习 09 | [三通道直方图均衡](project/05_intensity_transforms/color_histogram_equalization/README.md) | 灰度变换与增强 |
 
 ## 查看与运行
 
